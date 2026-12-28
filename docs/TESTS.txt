@@ -1,0 +1,79 @@
+test_assembly_layers_remain (test_editorial.TestEditorial.test_assembly_layers_remain) ... ok
+test_canvas_does_not_destroy_layers (test_editorial.TestEditorial.test_canvas_does_not_destroy_layers) ... ok
+test_canvas_layer_composition (test_editorial.TestEditorial.test_canvas_layer_composition) ... ok
+test_caption_unicode_editing (test_editorial.TestEditorial.test_caption_unicode_editing) ... ok
+test_database_roundtrip (test_editorial.TestEditorial.test_database_roundtrip) ... ok
+test_dialogue_overflow (test_editorial.TestEditorial.test_dialogue_overflow) ... ok
+test_install_plugin_guard (test_editorial.TestEditorial.test_install_plugin_guard) ... ok
+test_multi_page (test_editorial.TestEditorial.test_multi_page) ... ok
+test_package_roundtrip (test_editorial.TestEditorial.test_package_roundtrip) ... ok
+test_package_tamper_and_extra (test_editorial.TestEditorial.test_package_tamper_and_extra) ... ok
+test_panel_dialogue (test_editorial.TestEditorial.test_panel_dialogue) ... ok
+test_pdf_dimensions_and_bleed (test_editorial.TestEditorial.test_pdf_dimensions_and_bleed) ... ok
+test_plugin_activation_and_filter (test_editorial.TestEditorial.test_plugin_activation_and_filter) ... ok
+test_preflight_outside (test_editorial.TestEditorial.test_preflight_outside) ... ok
+test_preflight_upscale (test_editorial.TestEditorial.test_preflight_upscale) ... ok
+test_qr_and_sign (test_editorial.TestEditorial.test_qr_and_sign) ... ok
+test_qr_invalid_and_outside (test_editorial.TestEditorial.test_qr_invalid_and_outside) ... ok
+test_server_authenticated_render (test_editorial.TestEditorial.test_server_authenticated_render) ... ok
+test_server_external_http_forbidden (test_editorial.TestEditorial.test_server_external_http_forbidden) ... ok
+test_server_no_non_loopback (test_editorial.TestEditorial.test_server_no_non_loopback) ... ok
+test_standalone_kaba_and_session (test_editorial.TestEditorial.test_standalone_kaba_and_session) ... ok
+test_start_source_image (test_editorial.TestEditorial.test_start_source_image) ... ok
+test_alpha_preservation (test_kaba.TestBrush.test_alpha_preservation) ... ok
+test_config_conflict (test_kaba.TestBrush.test_config_conflict) ... ok
+test_controls_brightness (test_kaba.TestBrush.test_controls_brightness) ... ok
+test_deterministic (test_kaba.TestBrush.test_deterministic) ... ok
+test_dimensions_coverage_and_effect (test_kaba.TestBrush.test_dimensions_coverage_and_effect) ... ok
+test_each_other_control_changes_output (test_kaba.TestBrush.test_each_other_control_changes_output) ... ok
+test_file_api_and_aliases (test_kaba.TestBrush.test_file_api_and_aliases) ... ok
+test_flat_no_grid (test_kaba.TestBrush.test_flat_no_grid) ... ok
+test_jpeg_alpha_rejected (test_kaba.TestBrush.test_jpeg_alpha_rejected) ... ok
+test_source_not_modified (test_kaba.TestBrush.test_source_not_modified) ... ok
+test_tiny_and_transparent (test_kaba.TestBrush.test_tiny_and_transparent) ... ok
+test_unknown_mask (test_kaba.TestBrush.test_unknown_mask) ... ok
+test_zero_intensity_identity_even_with_mask (test_kaba.TestBrush.test_zero_intensity_identity_even_with_mask) ... ok
+test_delta_e_zero (test_kaba.TestColor.test_delta_e_zero) ... ok
+test_empty_mode (test_kaba.TestColor.test_empty_mode) ... ok
+test_mode_uses_actual_center_color (test_kaba.TestColor.test_mode_uses_actual_center_color) ... ok
+test_round_trip (test_kaba.TestColor.test_round_trip) ... ok
+test_white_and_black (test_kaba.TestColor.test_white_and_black) ... ok
+test_builtins_render_distinct (test_kaba.TestPlugins.test_builtins_render_distinct) ... ok
+test_duplicate_name (test_kaba.TestPlugins.test_duplicate_name) ... ok
+test_explicit_plugin (test_kaba.TestPlugins.test_explicit_plugin) ... ok
+test_invalid_plugin (test_kaba.TestPlugins.test_invalid_plugin) ... ok
+test_no_implicit_load (test_kaba.TestPlugins.test_no_implicit_load) ... ok
+test_zero_mask_strength (test_kaba.TestPlugins.test_zero_mask_strength) ... ok
+test_bounds (test_kaba.TestRegions.test_bounds) ... ok
+test_config_range (test_kaba.TestRegions.test_config_range) ... ok
+test_invalid_controls (test_kaba.TestRegions.test_invalid_controls) ... ok
+test_no_artificial_border (test_kaba.TestRegions.test_no_artificial_border) ... ok
+test_only_connected_component (test_kaba.TestRegions.test_only_connected_component) ... ok
+test_real_border_bands (test_kaba.TestRegions.test_real_border_bands) ... ok
+test_alpha_intensity_identity (test_reconstruction.TestReconstruction.test_alpha_intensity_identity) ... ok
+test_contour_control (test_reconstruction.TestReconstruction.test_contour_control) ... ok
+test_default_range (test_reconstruction.TestReconstruction.test_default_range) ... ok
+test_directional_texture_deterministic (test_reconstruction.TestReconstruction.test_directional_texture_deterministic) ... ok
+test_invalid_new_controls (test_reconstruction.TestReconstruction.test_invalid_new_controls) ... ok
+test_new_controls_and_legacy (test_reconstruction.TestReconstruction.test_new_controls_and_legacy) ... ok
+test_no_contour_on_constant (test_reconstruction.TestReconstruction.test_no_contour_on_constant) ... ok
+test_palette_controls_and_determinism (test_reconstruction.TestReconstruction.test_palette_controls_and_determinism) ... ok
+test_simplification_reduces_noise_and_keeps_edge (test_reconstruction.TestReconstruction.test_simplification_reduces_noise_and_keeps_edge) ... ok
+
+----------------------------------------------------------------------
+Ran 61 tests in 2.089s
+
+OK
+
+Additional release verification:
+- Core source AST matches 0.3.0 after ignoring string constants.
+- 14 deterministic rendering combinations (two modes, with and without each
+  of the six native masks) yielded identical pixel hashes to 0.3.0.
+- Core and example plugin wheels installed without fetching dependencies;
+  both report version 0.3.1 and author asytrick.
+- All six native masks listed; installed crosshatch entry point loaded.
+- Synthetic two-page comic created successfully; PDF and CCKMZ author
+  metadata verified as asytrick; the previous two-page CCKMZ opened.
+  The intentionally small synthetic source triggered expected DPI warnings.
+- Gen-AI, RAG, live stock-photo API calls, public HTTPS, PyPI and GitHub
+  publication were not tested; those milestones are not implemented here.
