@@ -211,31 +211,6 @@ reference, renders, comparison.png, and results.json.
 
 See [API reference](docs/API.md), [roadmap](docs/ROADMAP.md), [Gen-AI and RAG design](docs/GENAI_RAG_DESIGN.md) and [test results](docs/TESTS.txt).
 
-## Limitations
-
-- PDF pages are rasterized in RGB, without editable vector text, CMYK/ICC,
-  PDF/X conformance, or imposition. Bleed (up to 10 mm) extends edge pixels,
-  rather than creating extra artwork. Confirm printer requirements.
-- Preflight reports declared DPI, approximate effective resolution of enlarged
-  images, elements outside the canvas, and small QR modules. It is not a
-  professional preflight tool.
-- QR uses the ReportLab encoder and a four-module quiet zone. A physical
-  scanner test is pending.
-- CCKMZ is an experimental format. Generative text-to-image and narrative RAG,
-  including photo search providers, are planned for 0.5 Beta.
-- Limits: 32 MP per page/image, 64 pages, 128 layers per page, 64 MB compressed
-  CCKMZ, 96 MP total assets, and 64 MP for simultaneous PNG assembly or
-  remote rendering. PDF export processes pages sequentially.
-
-## Localization release
-
-0.3.1 translates the source comments, documentation, messages, CLI help,
-example text, and tests to English. The author identifier is asytrick.
-Public commands, CCKMZ format, KABA algorithm, and plugin entry-point
-contract remain compatible with 0.3.0. User-supplied project text is not
-translated or modified automatically.
-
-
 ---
 
 ## 🗺️ Roadmap
