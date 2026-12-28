@@ -244,10 +244,6 @@ translated or modified automatically.
 | --- | --- | --- |
 | 0.1 / 0.2 Alpha | KABA adaptive brush and pictorial reconstruction | Implemented |
 | 0.3.0 Alpha | Comic composition, original API, plugins, CCKMZ, PDF, SQLite, and server | Implemented |
-| 0.3.1 Alpha | English localization, author metadata, technical documentation | Implemented |
-| 0.5 Beta | Gen-AI, RAG and visual narratives; Openverse/Pixabay adapters | Planned |
-| 1.0 RC | Integration, regression testing, documentation and print validation | Planned |
-| 1.0 Stable | GitHub releases and PyPI publication | Planned |
 
 Photo searches will retrieve references on demand, subject to provider terms and each asset's license. Stock image retrieval is not permission for bulk downloading or AI training. The Gen-AI/RAG module and live search adapters are not part of 0.3.1.
 
